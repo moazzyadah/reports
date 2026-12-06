@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-04",
-  "fetched_at": "2026-12-05T13:55:59.161706Z",
+  "date": "2026-12-05",
+  "fetched_at": "2026-12-06T14:04:55.544079Z",
   "brands": [
     {
       "key": "feluka",
@@ -57,7 +57,13 @@
       "name": "مستقبل",
       "currency": "TRY",
       "yesterday": {
-        "spend": 0
+        "spend": 0.0,
+        "reach": 0,
+        "impressions": 0,
+        "count_onsite_conversion.total_messaging_connection": 1,
+        "count_onsite_conversion.messaging_user_depth_2_message_send": 1,
+        "cpr_onsite_conversion.messaging_user_depth_2_message_send": 0.0,
+        "cpr_onsite_conversion.total_messaging_connection": 0.0
       },
       "active_campaigns_lifetime": [
         {
@@ -77,7 +83,7 @@
           "count_onsite_conversion.messaging_conversation_replied_7d": 1584,
           "count_onsite_web_lead": 74,
           "count_onsite_conversion.messaging_block": 18,
-          "count_onsite_conversion.total_messaging_connection": 3317,
+          "count_onsite_conversion.total_messaging_connection": 3318,
           "count_onsite_app_purchase": 38,
           "count_onsite_conversion.post_unlike": 166,
           "count_post_engagement": 12378,
@@ -90,7 +96,7 @@
           "count_onsite_conversion.messaging_welcome_message_view": 1746,
           "count_post_interaction_net": 1583,
           "count_post_uncomment": 1,
-          "count_onsite_conversion.messaging_user_depth_2_message_send": 1089,
+          "count_onsite_conversion.messaging_user_depth_2_message_send": 1090,
           "count_onsite_conversion.messaging_first_reply": 2678,
           "count_post": 187,
           "count_onsite_conversion.post_unsave": 1,
@@ -115,9 +121,9 @@
           "cpr_onsite_conversion.messaging_conversation_started_7d": 6.977645,
           "cpr_onsite_web_purchase": 547.377895,
           "cpr_onsite_conversion.messaging_conversation_replied_7d": 13.13154,
-          "cpr_onsite_conversion.messaging_user_depth_2_message_send": 19.100422,
+          "cpr_onsite_conversion.messaging_user_depth_2_message_send": 19.082899,
           "cpr_post_engagement": 1.68043,
-          "cpr_onsite_conversion.total_messaging_connection": 6.270835,
+          "cpr_onsite_conversion.total_messaging_connection": 6.268945,
           "cpr_onsite_conversion.messaging_user_depth_3_message_send": 46.120532,
           "cpr_lead": 281.085946,
           "cpr_onsite_conversion.lead_grouped": 281.085946,
