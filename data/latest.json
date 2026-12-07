@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-05",
-  "fetched_at": "2026-12-06T14:04:55.544079Z",
+  "date": "2026-12-06",
+  "fetched_at": "2026-12-07T16:31:32.114740Z",
   "brands": [
     {
       "key": "feluka",
@@ -61,9 +61,9 @@
         "reach": 0,
         "impressions": 0,
         "count_onsite_conversion.total_messaging_connection": 1,
-        "count_onsite_conversion.messaging_user_depth_2_message_send": 1,
-        "cpr_onsite_conversion.messaging_user_depth_2_message_send": 0.0,
-        "cpr_onsite_conversion.total_messaging_connection": 0.0
+        "count_onsite_conversion.messaging_user_depth_3_message_send": 1,
+        "cpr_onsite_conversion.total_messaging_connection": 0.0,
+        "cpr_onsite_conversion.messaging_user_depth_3_message_send": 0.0
       },
       "active_campaigns_lifetime": [
         {
@@ -83,7 +83,7 @@
           "count_onsite_conversion.messaging_conversation_replied_7d": 1584,
           "count_onsite_web_lead": 74,
           "count_onsite_conversion.messaging_block": 18,
-          "count_onsite_conversion.total_messaging_connection": 3318,
+          "count_onsite_conversion.total_messaging_connection": 3319,
           "count_onsite_app_purchase": 38,
           "count_onsite_conversion.post_unlike": 166,
           "count_post_engagement": 12378,
@@ -102,7 +102,7 @@
           "count_onsite_conversion.post_unsave": 1,
           "count_onsite_conversion.post_save": 184,
           "count_onsite_conversion.post_net_comment": 85,
-          "count_onsite_conversion.messaging_user_depth_3_message_send": 451,
+          "count_onsite_conversion.messaging_user_depth_3_message_send": 452,
           "count_onsite_conversion.post_net_save": 183,
           "count_onsite_conversion.purchase": 38,
           "count_onsite_conversion.post_net_like": 1128,
@@ -123,8 +123,8 @@
           "cpr_onsite_conversion.messaging_conversation_replied_7d": 13.13154,
           "cpr_onsite_conversion.messaging_user_depth_2_message_send": 19.082899,
           "cpr_post_engagement": 1.68043,
-          "cpr_onsite_conversion.total_messaging_connection": 6.268945,
-          "cpr_onsite_conversion.messaging_user_depth_3_message_send": 46.120532,
+          "cpr_onsite_conversion.total_messaging_connection": 6.267056,
+          "cpr_onsite_conversion.messaging_user_depth_3_message_send": 46.018496,
           "cpr_lead": 281.085946,
           "cpr_onsite_conversion.lead_grouped": 281.085946,
           "cpr_post_interaction_gross": 11.879132,
