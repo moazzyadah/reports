@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-06",
-  "fetched_at": "2026-12-07T16:31:32.114740Z",
+  "date": "2026-12-07",
+  "fetched_at": "2026-12-08T16:05:38.777411Z",
   "brands": [
     {
       "key": "feluka",
@@ -57,13 +57,7 @@
       "name": "مستقبل",
       "currency": "TRY",
       "yesterday": {
-        "spend": 0.0,
-        "reach": 0,
-        "impressions": 0,
-        "count_onsite_conversion.total_messaging_connection": 1,
-        "count_onsite_conversion.messaging_user_depth_3_message_send": 1,
-        "cpr_onsite_conversion.total_messaging_connection": 0.0,
-        "cpr_onsite_conversion.messaging_user_depth_3_message_send": 0.0
+        "spend": 0
       },
       "active_campaigns_lifetime": [
         {
