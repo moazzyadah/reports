@@ -1,0 +1,27 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "L=\"$HOME/.claude/projects/-home-sms-montage/memory\"; [ -d \"$L/.git\" ] && exit 0; M=\"$HOME/agent-memory\"; { if [ -d \"$M/.git\" ]; then git -C \"$M\" pull -q --rebase --autostash; else git clone -q https://github.com/moazzyadah/agent-memory.git \"$M\" || gh repo clone moazzyadah/agent-memory \"$M\"; fi; } >/dev/null 2>&1; if [ -f \"$M/cloud/session_start.sh\" ]; then bash \"$M/cloud/session_start.sh\"; else echo \"🚨🚨🚨 ذاكرة معاذ (moazzyadah/agent-memory) ما اتحمّلتش في الجلسة دي: قول لمعاذ في أول رد إن قواعد الجهاز مش متاحة.\"; fi",
+            "timeout": 60
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if [ -f \"$HOME/agent-memory/cloud/session_end.sh\" ]; then bash \"$HOME/agent-memory/cloud/session_end.sh\"; fi",
+            "timeout": 60
+          }
+        ]
+      }
+    ]
+  }
+}
